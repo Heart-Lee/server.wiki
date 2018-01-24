@@ -8,6 +8,8 @@ $ dpkg -i elasticsearch-6.0.0.deb
 # install plugin
 $ cd /usr/share/elasticsearch
 $ bin/elasticsearch-plugin install https://github.com/HowookJeong/elasticsearch-analysis-arirang/releases/download/6.0.0/elasticsearch-analysis-arirang-6.0.0.zip
+$ bin/elasticsearch-plugin install ingest-geoip
+$ bin/elasticsearch-plugin install ingest-user-agent
 
 # after configuration
 $ systemctl enable elasticsearch.service
