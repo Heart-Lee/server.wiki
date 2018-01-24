@@ -29,4 +29,12 @@ $ systemctl enable elasticsearch.service
 * /usr/lib/systemd/system/elasticsearch.service
   * LimitMEMLOCK=infinity, if bootstrap.memory_lock: true
 
-
+## Test
+```
+$ curl -XGET 'localhost:9200/_analyze?pretty' -H 'Content-Type: application/json' -d'
+{
+  "analyzer" : "arirang_analyzer",
+  "text" : "안녕하세요. 저는 이마음입니다."
+}
+'
+```
