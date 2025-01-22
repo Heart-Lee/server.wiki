@@ -63,3 +63,12 @@
   * created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 
   * updated_at TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+
+## 다큐먼트/비정형(doc) 데이터 컬럼
+
+* doc JSON
+  * json validation 을 위해 JSON Type을 사용한다.
+* 다음의 경우 다큐먼트/비정형 데이터를 적극적으로 쓰도록 하자.
+  * 인덱스가 필요하지 않은 컬럼들
+  * 잦은 alter 가 예상되는 불명확한 테이블 데이터
+  * schemaless 모델 구조를 지향하는 사용하는 경우
